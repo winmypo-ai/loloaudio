@@ -1,0 +1,43 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: serif;
+}
+
+/* Imagen pantalla completa */
+.fullscreen-bg {
+  position: fixed;
+  inset: 0;
+  background: url("assets/plantilla.jpeg") center center / contain no-repeat;
+  background-color: #000;
+}
+
+/* Botón dorado elegante */
+.play-btn {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  padding: 14px 22px;
+  border-radius: 40px;
+  border: 1px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.play-btn span {
+  color: #d4af37;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 15px;
+}
+
+.play-btn:hover {
+  transform: scale(1.05);
+  background: rgba(255,255,255,0.25);
+}
